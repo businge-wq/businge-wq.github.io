@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Katenta Nav - Approval Code</title>
+<style>body{font-family:system-ui,sans-serif;margin:40px auto;max-width:640px;padding:0 16px;color:#222}code{display:block;font-size:20px;word-break:break-all;background:#f2f2f2;border:1px solid #ccc;border-radius:8px;padding:16px;margin:12px 0}.lbl{font-weight:600;margin-top:24px}</style>
+</head>
+<body>
+<h1>Katenta Nav approval</h1>
+<p>If you just approved access on Tesla's page, your one-time code is:</p>
+<div class="lbl">Code</div>
+<code id="code">(none found)</code>
+<div class="lbl">State</div>
+<code id="state">(none found)</code>
+<p>Kat picks this up automatically. You can close this page.</p>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById('code').textContent=p.get('code')||'(none found)';
+document.getElementById('state').textContent=p.get('state')||'(none found)';
+</script>
+</body>
+</html>
